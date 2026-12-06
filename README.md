@@ -1,6 +1,6 @@
-# DailyMart POS
+# MA COMSUMER GOOD TRADING POS
 
-A pastel-themed point-of-sale system for a small sari-sari store, with separate **Admin** and **Sales Representative (cashier)** roles. Branded as DailyMart and built with Node.js, Express, EJS, and PostgreSQL, deployable to Vercel.
+A pastel-themed point-of-sale system for a small sari-sari store, with separate **Admin** and **Sales Representative (cashier)** roles. Branded as MA COMSUMER GOOD TRADING and built with Node.js, Express, EJS, and PostgreSQL, deployable to Vercel.
 
 ## Features
 
